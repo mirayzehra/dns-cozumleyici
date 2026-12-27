@@ -1,0 +1,38 @@
+{
+    "ogrenci_no": "250401006",
+    "esik_ms": 106,
+    "toplam_sorgu": 2,
+    "bulgular": [
+        {
+            "hedef": "google.com",
+            "zaman": "2026-12-27T09:38:33.195949",
+            "tur": "Forward DNS",
+            "sonuc": [
+                "216.239.38.120"
+            ],
+            "sure_ms": 11.347,
+            "durum": "Basarili",
+            "severity": "Low",
+            "oneri": "DNS sorgusu normal surede tamamlandi."
+        },
+        {
+            "hedef": "youtube.com",
+            "zaman": "2026-12-27T09:38:33.207475",
+            "tur": "Forward DNS",
+            "sonuc": [
+                "142.251.157.4",
+                "142.251.152.4",
+                "142.251.150.4",
+                "142.251.154.4",
+                "142.251.153.4",
+                "142.251.155.4",
+                "142.251.151.4",
+                "142.251.156.4"
+            ],
+            "sure_ms": 6.696,
+            "durum": "Basarili",
+            "severity": "Low",
+            "oneri": "DNS sorgusu normal surede tamamlandi."
+        }
+    ]
+}
